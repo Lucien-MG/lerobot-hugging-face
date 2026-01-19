@@ -1,0 +1,16 @@
+.venv/bin/lerobot-record \
+    --robot.type=so101_follower \
+    --robot.port=/dev/ttyACM0 \
+    --robot.id=epita_follower_arm \
+    --robot.cameras="{ front: {type: opencv, index_or_path: 2, width: 640, height: 480, fps: 10}}" \
+    --teleop.type=so101_leader \
+    --teleop.port=/dev/ttyACM1 \
+    --teleop.id=epita_leader_arm \
+    --display_data=true \
+    --dataset.single_task="so101_pick_and_place_cube_in_yellow_box_hard" \
+    --dataset.episode_time_s=30 \
+    --dataset.reset_time_s=30 \
+    --dataset.repo_id=Lpremier/so101_pick_and_place_cube_in_yellow_box_hard \
+    --dataset.num_episodes=100 \
+    --dataset.push_to_hub=True \
+    --resume=True

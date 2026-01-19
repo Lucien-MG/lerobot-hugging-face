@@ -1,0 +1,1 @@
+hf download Lpremier/so101_pick_and_place_raw --repo-type dataset --local-dir /home/lucien/.cache/huggingface/lerobot/Lpremier/so101_pick_and_place_raw
